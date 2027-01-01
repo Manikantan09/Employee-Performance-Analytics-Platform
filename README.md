@@ -178,6 +178,4 @@ The GitHub Actions workflow in `.github/workflows/ci.yml` is configured to run t
 
 Bug reports and focused improvements are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for local checks and contribution conventions.
 
-## Project credit and license
 
-The existing project documentation credits [Amir Honardoust](https://github.com/AmirhosseinHonardoust). Keep applicable upstream attribution if redistributing this project. No `LICENSE` file is currently included; add or confirm the applicable license before reuse or redistribution.
