@@ -6,6 +6,7 @@ requires-python = ">=3.10"
 readme = "README.md"
 license = { text = "MIT" }
 dependencies = [
+    'streamlit',
     "pandas>=2.0,<3.0",
     "matplotlib>=3.7,<4.0",
 ]

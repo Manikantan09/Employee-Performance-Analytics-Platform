@@ -1,3 +1,5 @@
+Based on [Employee-Performance-Analytics](https://github.com/AmirhosseinHonardoust/Employee-Performance-Analytics) by Amir Honardoust (MIT). I added a Streamlit dashboard: `streamlit run dashboard.py`
+
 # Employee Performance Analytics
 
 A small Python, SQLite, and Streamlit project for exploring a synthetic employee dataset. It validates CSV input, calculates department and employee KPIs with SQL, exports reports and charts, and provides an interactive dashboard.
